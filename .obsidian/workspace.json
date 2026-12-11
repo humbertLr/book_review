@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal Knowledge Management System/00_Daily/2026-12-11.md",
+                "file": "Personal Knowledge Management System/Templates/Daily.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-11"
+              "title": "Daily"
             }
           },
           {
@@ -312,8 +312,8 @@
   },
   "active": "4337a4dce3382325",
   "lastOpenFiles": [
-    "Personal Knowledge Management System/Templates/Daily.md",
     "Personal Knowledge Management System/00_Daily/2026-12-11.md",
+    "Personal Knowledge Management System/Templates/Daily.md",
     "2026-12-11.md",
     "Personal Knowledge Management System/Knowledge_Map.md",
     "Book/原则.md",
