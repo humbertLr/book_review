@@ -1,5 +1,5 @@
 {
-  "showLineNumber": false,
+  "showLineNumber": true,
   "tabSize": 2,
   "smartIndentList": true,
   "strictLineBreaks": true,
@@ -7,5 +7,6 @@
   "defaultViewMode": "source",
   "livePreview": true,
   "useTab": false,
-  "vimMode": false
+  "vimMode": false,
+  "propertiesInDocument": "source"
 }
