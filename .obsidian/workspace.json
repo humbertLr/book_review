@@ -207,8 +207,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "77cfc6c4f1f2d513",
@@ -311,8 +310,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4337a4dce3382325",
+  "active": "9490359e31b55610",
   "lastOpenFiles": [
+    "未命名",
     "未命名 2.md",
     "三月答辩.md",
     "问题推进.md",
@@ -326,7 +326,6 @@
     "Put thin on.md",
     "PDK.md",
     "半导体/ESD器件防护.md",
-    "未命名",
     "主体性.md",
     "谱系学.md",
     "烹饪学习.md",
@@ -339,7 +338,6 @@
     "公司.md",
     "底层原则.md",
     "大语言模型.md",
-    "抽象分类能力.md",
     "Pasted image 20260131131851.png",
     "Psychology/Pasted image 20251221203001.png",
     "半导体",
