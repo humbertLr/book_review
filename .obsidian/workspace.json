@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Personal Knowledge Management System/Templates/Daily.md",
+                "file": "Personal Knowledge Management System/00_Daily/2026-12-11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Daily"
+              "title": "2026-12-11"
             }
           },
           {
@@ -312,8 +312,9 @@
   },
   "active": "4337a4dce3382325",
   "lastOpenFiles": [
-    "2026-12-11.md",
     "Personal Knowledge Management System/Templates/Daily.md",
+    "Personal Knowledge Management System/00_Daily/2026-12-11.md",
+    "2026-12-11.md",
     "Personal Knowledge Management System/Knowledge_Map.md",
     "Book/原则.md",
     "Personal Knowledge Management System/99_Archive",
@@ -347,7 +348,6 @@
     "非暴力沟通.md",
     "Warren Buffet.md",
     "数字孪生.md",
-    "产业链.md",
     "Pasted image 20260131131851.png",
     "Psychology/Pasted image 20251221203001.png",
     "Psychology/Pasted image 20251221203345.png",
