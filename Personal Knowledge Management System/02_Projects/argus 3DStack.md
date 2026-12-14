@@ -22,4 +22,4 @@ Die Layout -> Assembly Layout -> Layout Netlist -> schematic vs. schematic
 2. 验证对象。
 
 Argus 3DStack能做什么
-1. Assembly。 
+1. Assembly。根据提供的die layout和坐标信息
