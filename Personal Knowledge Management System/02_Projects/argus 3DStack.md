@@ -6,4 +6,5 @@
 基础概念
 - Die裸片，组装的基本对象。
 - Interface界面，两个物理组件发生连接的区域。
-- Stack-up 
+- Stack-up堆叠关系
+- Interconnect 
