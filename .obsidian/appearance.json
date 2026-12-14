@@ -3,5 +3,6 @@
   "enabledCssSnippets": [
     "default"
   ],
-  "textFontFamily": "Arial,宋体"
+  "textFontFamily": "Arial,宋体",
+  "showRibbon": true
 }
