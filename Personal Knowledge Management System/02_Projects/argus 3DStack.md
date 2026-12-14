@@ -7,4 +7,5 @@
 - Die裸片，组装的基本对象。
 - Interface界面，两个物理组件发生连接的区域。
 - Stack-up堆叠关系
-- Interconnect互连结构，负责传递 
+- Interconnect互连结构，负责传递信号和电源的物理结构
+- Verificatio
