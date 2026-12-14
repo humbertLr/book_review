@@ -8,4 +8,4 @@
 - Interface界面，两个物理组件发生连接的区域。
 - Stack-up堆叠关系
 - Interconnect互连结构，负责传递信号和电源的物理结构
-- Verification Constraint验证约束，
+- Verification Constraint验证约束，结构和关系必须
