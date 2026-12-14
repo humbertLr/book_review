@@ -19,4 +19,4 @@ Die Layout -> Assembly Layout -> Layout Netlist -> schematic vs. schematic
 
 关键信息点
 1. 界面配对对象
-2. 
+2. 验证对象。
