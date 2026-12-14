@@ -16,3 +16,7 @@ DRM可以同时描述Die内部和Die之间的规则，3DStack主要关注的是�
 
 Argus 3DStack的基本流程
 Die Layout -> Assembly Layout -> Layout Netlist -> schematic vs. schematic
+
+关键信息点
+1. 界面配对对象
+2. 
