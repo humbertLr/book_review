@@ -25,4 +25,4 @@ Argus 3DStack能做什么
 1. Assembly。根据提供的die layout和坐标信息进行die组装
 2. Alignment Check。界面几何验证，可检查Pad的中心对齐、面积覆盖及包围关系。
 3. Verifiability check。可验证性检查，界面端口信息的对应，No Text, multi text, floating text.
-4. Connectivity Check。连接关系检查，提取相关的连接关系，检查Open/Short问题。==这里应该是 
+4. Connectivity Check。连接关系检查，提取相关的连接关系，检查Open/Short问题。==这里应该是界面间的连接关系把，
