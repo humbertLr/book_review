@@ -15,4 +15,4 @@ rule文件的作用。把客户对物理系统的描述与约束，转换为EDA�
 DRM可以同时描述Die内部和Die之间的规则，3DStack主要关注的是跨Die的组装和接口验证。
 
 Argus 3DStack的基本流程
-Die Layout -> Assembly Layout -> Layout Netlist -> 
+Die Layout -> Assembly Layout -> Layout Netlist -> schematic vs. schematic
