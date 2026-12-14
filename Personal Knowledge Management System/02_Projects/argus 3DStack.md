@@ -21,4 +21,5 @@ Die Layout -> Assembly Layout -> Layout Netlist -> schematic vs. schematic
 1. 界面配对对象
 2. 验证对象。
 
-Argus 3DStack 
+Argus 3DStack能做什么
+1. Assembly。 
